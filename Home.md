@@ -1,7 +1,8 @@
-Welcome to the dynamic-architect-repo wiki!
 # 🌌 Dynamic Architect Guide
 
 Welcome to the official Wiki for the **Dynamic Architect Repository** — your mission control for launching and sharing GPT-powered tools.
+
+👉 [Launch Satellite UI](https://dynamic-architect.vercel.app/satellite)
 
 ---
 
@@ -52,6 +53,14 @@ All GPTs must:
 > 🚀 This project is community-first — keep it clean, powerful, and future-ready!
 
 ---
+
+## 📬 Contact
+DM [@SahidAttaf](https://github.com/sahidattaf) · Pull requests welcome · Powered by Dynamic Super Boss Architect
+
+---
+
+🌌 *Explore. Build. Scale.* — Powered by Dynamic Architect Galaxy
+
 
 ## 📬 Contact (+5999) 523 0683
 DM @SahidAttaf · Pull requests welcome · Powered by Dynamic Super Boss Architect
