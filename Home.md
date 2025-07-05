@@ -4,6 +4,7 @@ Welcome to the official Wiki for the **Dynamic Architect Repository** — your m
 
 👉 [Launch Satellite UI](https://dynamic-architect.vercel.app/satellite)
 
+
 ---
 
 ## 📦 Getting Started
